@@ -1,16 +1,72 @@
-## Hi there 👋
 
-<!--
-**amrenmohamed/amrenmohamed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">AMRAN MOHAMED</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  Computer Science Graduate | Developer | Graphic Designer
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building meaningful digital experiences through technology,
+  creativity, and innovation.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=7FA9CE&center=true&vCenter=true&width=500&lines=Software+Development;Creative+Design;Technology+%26+Innovation;Always+Learning%2C+Always+Growing" />
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+Hello! I'm Amran, a Computer Science graduate with a passion for technology, creativity, and building meaningful digital solutions.
+
+I enjoy combining technical knowledge with creative thinking to develop projects that solve problems and create value.
+
+- 🎓 Computer Science Graduate — Batch 2026
+- 💻 Interested in Software Development
+- 🎨 Graphic Designer passionate about visual communication
+- 🌱 Continuously learning and exploring new technologies
+- 🚀 Interested in innovation and impactful digital solutions
+- 🌍 Based in Hargeisa, Somaliland
+
+## 🛠️ Technologies & Tools
+
+**Development**
+- JavaScript
+- TypeScript
+- React Native
+- Node.js
+- Git & GitHub
+- Visual Studio Code
+
+**Creative & Design**
+- Adobe Photoshop
+- Adobe Illustrator
+- Affinity
+
+## 🎯 Areas of Interest
+
+- Software Engineering
+- Mobile Application Development
+- Web Development
+- UI/UX Design
+- Digital Innovation
+- Technology for Social Impact
+
+## 🚀 What I'm Working Towards
+
+I'm focused on growing as a developer and creative professional, building practical projects, strengthening my technical skills, and exploring opportunities to make a meaningful impact through technology.
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating, and connecting with people who are passionate about technology and creativity.
+
+---
+
+<p align="center">
+  <i>"From Zero to Goal — Bold Visions, Lasting Impact."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ✨
+</p>
