@@ -35,13 +35,13 @@ I enjoy combining technical knowledge with creative thinking to develop projects
 <h3 align="left">💻 Development</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,github,vscode" />
 </p>
 
 <h3 align="left">🎨 Design & Creative Tools</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ps,ai,figma" />
+  <img src="https://skillicons.dev/icons?i=ps,ai,affinity" />
 </p>
 
 
