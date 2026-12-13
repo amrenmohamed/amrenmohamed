@@ -29,20 +29,26 @@ I enjoy combining technical knowledge with creative thinking to develop projects
 - 🚀 Interested in innovation and impactful digital solutions
 - 🌍 Based in Hargeisa, Somaliland
 
-## 🛠️ Technologies & Tools
 
-**Development**
-- JavaScript
-- TypeScript
-- React Native
-- Node.js
-- Git & GitHub
-- Visual Studio Code
+<h2 align="left">🛠️ Technologies & Tools</h2>
 
-**Creative & Design**
-- Adobe Photoshop
-- Adobe Illustrator
-- Affinity
+<h3 align="left">💻 Development</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,vscode" />
+</p>
+
+<h3 align="left">🎨 Design & Creative Tools</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ps,ai,figma" />
+</p>
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=7FA9CE&height=2&section=header" width="100%" />
+</p>
+
 
 ## 🎯 Areas of Interest
 
