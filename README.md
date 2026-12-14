@@ -61,6 +61,18 @@ I enjoy combining technical knowledge with creative thinking to develop projects
 
 ## 🚀 What I'm Working Towards
 
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="Amran's GitHub Statistics" width="49%" />
+  <img src="./profile/top-langs.svg" alt="Amran's Most Used Languages" width="49%" />
+</p>
+
+---
+
+
 I'm focused on growing as a developer and creative professional, building practical projects, strengthening my technical skills, and exploring opportunities to make a meaningful impact through technology.
 
 ## 🤝 Let's Connect
