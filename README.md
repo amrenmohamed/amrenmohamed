@@ -17,9 +17,7 @@
 
 ## 👩‍💻 About Me
 
-Hello! I'm Amran, a Computer Science graduate with a passion for technology, creativity, and building meaningful digital solutions.
-
-I enjoy combining technical knowledge with creative thinking to develop practical applications, explore innovative ideas, and create digital experiences that make a difference.
+Hello! I'm Amran, Computer Science Graduate | Software Developer | Graphic Designer | Youth & Social Impact Advocate. Building ideas into meaningful digital solutions.
 
 - 🎓 Computer Science Graduate — Batch 2026
 - 💻 Interested in Software Engineering and Application Development
