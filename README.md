@@ -2,7 +2,7 @@
 <h1 align="center">AMRAN MOHAMED</h1> 
 
 <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Amran Mohamed - Developer Portfolio Banner"/>
+  <img src="./Amran Mohamed Creative Developer Banner.png" width="100%" alt="Amran Mohamed - Developer Portfolio Banner"/>
 </p>
 
 <h3 align="center">Computer Science Graduate | Software Developer | Graphic Designer</h3>
